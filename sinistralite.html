@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://*.supabase.co; worker-src 'self' blob:; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Sinistralité Vie — GTA Assurances Vie</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4A1E05">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GTA Analyse">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="core/img/favicon.png">
+<link rel="stylesheet" href="core/core.css">
+<script src="core/theme-early.js"></script>
+</head>
+<body>
+<div id="splash" class="splash" aria-hidden="true"><div class="sp-in"><img src="core/img/logo-vie.png" alt=""><div class="sp-t">Sinistralité Vie</div><i class="sp-bar"><b></b></i></div></div>
+<img data-blank-logo src="core/img/logo-vie.png" alt="" hidden>
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <img src="core/img/logo-vie.png" alt="GTA Assurances Vie">
+    <div class="tb-sep"></div>
+    <div class="tb-title"><b>Sinistralité</b><span>Reporting actuariel mensuel</span></div>
+    <div class="tb-arrete off" id="tbArrete"><i></i><span>Aucun arrêté chargé</span></div>
+    <button class="tb-btn" id="themeBtn" type="button" title="Mode sombre" aria-label="Basculer le thème"><span class="th-sun"></span><span class="th-moon"></span></button>
+    <div class="tb-right" id="tbRight"></div>
+  </header>
+  <nav class="side" id="side"></nav>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="modalRoot"></div>
+<div id="chartSandbox"></div>
+<div id="printRoot"></div>
+<script src="lib/xlsx.full.min.js"></script>
+<script src="lib/chart.umd.min.js"></script>
+<script src="lib/chartjs-plugin-datalabels.min.js"></script>
+<script src="lib/docx.umd.js"></script>
+<script src="lib/html-to-image.min.js"></script>
+<script src="env.js"></script>
+<script src="core/gta-core.js"></script>
+<script src="core/pwa.js"></script>
+<script src="modules/sinistralite.js"></script>
+</body>
+</html>

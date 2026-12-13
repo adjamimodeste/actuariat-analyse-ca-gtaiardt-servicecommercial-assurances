@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://*.supabase.co; worker-src 'self' blob:; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Plateforme d'analyse — GTA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4A1E05">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GTA Analyse">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="core/img/favicon.png">
+<link rel="stylesheet" href="core/core.css">
+<script src="core/theme-early.js"></script>
+</head>
+<body>
+<div id="splash" class="splash" aria-hidden="true"><div class="sp-in"><img src="core/img/logo-iard.png" alt=""><div class="sp-t">Plateforme d'analyse</div><i class="sp-bar"><b></b></i></div></div>
+
+<div id="login" class="login hidden">
+  <div class="login-side">
+    <div>
+      <div class="chip"><img src="core/img/logo-iard.png" alt="GTA ASSURANCES"><i></i><img src="core/img/logo-vie.png" alt="GTA Assurances Vie"></div>
+      <h1>Plateforme d'analyse</h1>
+      <p>Chiffre d'affaires Non-vie et Vie, sinistralité : tableaux de bord, budget, analyses détaillées et rapports mensuels, dans un même outil.</p>
+      <div class="lg-mods"><span>CA Non-vie</span><span>CA Vie</span><span>Sinistralité Vie</span></div>
+    </div>
+    <small>Accès personnel et nominatif. Les fichiers analysés restent sur votre poste : ils ne sont ni transmis ni conservés.</small>
+  </div>
+  <div class="login-form"><form class="login-box" id="lgBox" autocomplete="on" novalidate></form></div>
+</div>
+
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <img src="core/img/logo-iard.png" alt="GTA ASSURANCES">
+    <div class="tb-sep"></div>
+    <div class="tb-title"><b>Plateforme d'analyse</b><span>GTA ASSURANCES · GTA Assurances Vie</span></div>
+    <div class="tb-right" id="tbRight" style="margin-left:auto">
+      <button class="tb-btn" id="themeBtn" type="button" title="Mode sombre" aria-label="Basculer le thème"><span class="th-sun"></span><span class="th-moon"></span></button>
+    </div>
+  </header>
+  <nav class="side" id="side"></nav>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="modalRoot"></div>
+<script src="env.js"></script>
+<script src="core/gta-core.js"></script>
+<script src="core/ui-base.js"></script>
+<script src="core/pwa.js"></script>
+<script src="core/portal-app.js"></script>
+</body>
+</html>
