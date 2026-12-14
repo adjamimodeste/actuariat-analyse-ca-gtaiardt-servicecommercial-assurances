@@ -213,7 +213,7 @@ async function userForm(u) {
   });
   if (!res) return;
   if (!res.full_name) return toast('Indiquez le nom de l\'utilisateur.', true);
-  if (isNew && !/^[a-z0-9._@-]{3,60}$/.test(res.login)) return toast('Identifiant : 3 caractères minimum, lettres sans accent, chiffres, point ou tiret.', true);
+  if (isNew && !/^[a-z0-9._@-]{3,60}$/.test(res.login)) return toast('Identifiant : 3 s minimum, lettres sans accent, chiffres, point ou tiret.', true);
   if (isNew && GTA.pwdIssues(res.password).length) return toast('Mot de passe provisoire trop faible : ' + GTA.pwdIssues(res.password).join(', ') + '.', true);
   if (!isNew && u.id === GTA.user.id && !res.perms['adm.comptes']) return toast('Vous ne pouvez pas retirer votre propre droit « Gérer les comptes ».', true);
   if (!isNew && u.id === GTA.user.id && !res.active) return toast('Vous ne pouvez pas désactiver votre propre compte.', true);
@@ -292,7 +292,7 @@ async function aStatus() {
     <div class="field"><label>Style</label><select class="input" id="b_lv">${[['info', 'Information'], ['warn', 'Avertissement'], ['ok', 'Bonne nouvelle']].map(([v, l]) => `<option value="${v}" ${st.banner.level === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div></div></div>
   <div class="card"><div class="card-h"><h3>Sécurité des sessions</h3></div><div class="card-b">
     <div class="field"><label>Déconnexion automatique après inactivité (minutes)</label><input class="input" id="sec_in" value="${esc(st.security.inactivity)}" style="max-width:140px"></div>
-    <p class="hint">Les mots de passe comportent au moins 10 caractères, une majuscule, une minuscule et un chiffre. Fermer l'onglet déconnecte l'utilisateur.</p></div></div></div>`;
+    <p class="hint">Les mots de passe comportent au moins 6 caractères, une majuscule, une minuscule et un chiffre. Fermer l'onglet déconnecte l'utilisateur.</p></div></div></div>`;
   $$('input[name="smode"]').forEach(r => r.onchange = () => { $$('.radio-card').forEach(c => c.classList.toggle('on', c.querySelector('input').checked)); });
   const read = () => ({
     status: { mode: $('input[name="smode"]:checked').value, from: $('#s_from').value, reprise: $('#s_rep').value, suspendu: { title: $('#s_st').value.trim(), text: $('#s_sx').value.trim() }, maintenance: { title: $('#s_mt').value.trim(), text: $('#s_mx').value.trim() } },
