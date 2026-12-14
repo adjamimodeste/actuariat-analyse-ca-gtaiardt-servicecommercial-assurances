@@ -106,7 +106,7 @@
     if (GTA.user) GTA.user.must_change_pwd = false;
     const s = ss.get(); if (s && s.me) { s.me.must_change_pwd = false; ss.set(s); }
   }
-  /* Règles du mot de passe : 10 caractères, majuscule, minuscule, chiffre */
+  /* Règles du mot de passe : 6 caractères, majuscule, minuscule, chiffre */
   function pwdIssues(p) {
     const r = []; p = String(p || '');
     if (p.length < 6) r.push('6 caractères minimum');
