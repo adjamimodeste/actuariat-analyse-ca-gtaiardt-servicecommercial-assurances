@@ -109,7 +109,7 @@
   /* Règles du mot de passe : 10 caractères, majuscule, minuscule, chiffre */
   function pwdIssues(p) {
     const r = []; p = String(p || '');
-    if (p.length < 10) r.push('10 caractères minimum');
+    if (p.length < 6) r.push('6 caractères minimum');
     if (!/[A-Z]/.test(p)) r.push('une majuscule');
     if (!/[a-z]/.test(p)) r.push('une minuscule');
     if (!/[0-9]/.test(p)) r.push('un chiffre');
