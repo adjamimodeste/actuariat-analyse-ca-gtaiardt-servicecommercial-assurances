@@ -76,7 +76,7 @@ function showPwd(forced) {
   $('#lgBox').innerHTML = `<h2>${forced ? 'Bienvenue, ' + esc(first()) : 'Changer mon mot de passe'}</h2>
     <div class="sub">${forced ? 'Pour votre première connexion, choisissez votre mot de passe personnel. Il remplace le mot de passe provisoire.' : 'Choisissez un nouveau mot de passe.'}</div>
     <div class="field"><label for="np1">Nouveau mot de passe</label><div class="pw-wrap"><input class="input" type="password" id="np1" autocomplete="new-password"><button type="button" class="pw-eye" data-eye="np1" aria-label="Afficher">${ic('eye')}</button></div></div>
-    <ul class="pw-rules" id="pwRules">${['10 caractères minimum', 'une majuscule', 'une minuscule', 'un chiffre'].map(r => `<li data-r="${r}">${r}</li>`).join('')}</ul>
+    <ul class="pw-rules" id="pwRules">${['6 caractères minimum', 'une majuscule', 'une minuscule', 'un chiffre'].map(r => `<li data-r="${r}">${r}</li>`).join('')}</ul>
     <div class="field"><label for="np2">Confirmation</label><input class="input" type="password" id="np2" autocomplete="new-password"></div>
     <div class="login-err" id="lgErr"></div>
     <button class="btn primary block" type="submit" id="npGo">Enregistrer mon mot de passe</button>
